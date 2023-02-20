@@ -5,8 +5,8 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "build": "webpack",
-    "start-dev": "webpack-dev-server --open"
+    "build": "node init && webpack",
+    "start-dev": "node init && webpack-dev-server --open"
   },
   "keywords": [],
   "author": "Lothric",
